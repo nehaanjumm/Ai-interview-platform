@@ -16,7 +16,6 @@ import AuthModel from '../components/AuthModel';
 import hrImg from "../assets/HR.png";
 import techImg from "../assets/tech.png";
 import confidenceImg from "../assets/confi.png";
-import creditImg from "../assets/credit.png";
 import evalImg from "../assets/ai-ans.png";
 import resumeImg from "../assets/resume.png";
 import pdfImg from "../assets/pdf.png";
@@ -254,11 +253,6 @@ function Home() {
                     img: confidenceImg,
                     title: "Confidence Detection",
                     desc: "Basic tone and voice analysis insights."
-                  },
-                  {
-                    img: creditImg,
-                    title: "Credits System",
-                    desc: "Unlock premium interview sessions easily."
                   }
                 ].map((mode, index) => (
                   <motion.div key={index}
